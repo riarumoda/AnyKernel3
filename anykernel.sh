@@ -15,7 +15,7 @@ supported.vendorpatchlevels=
 KERNEL_BUILD_TYPE="Weekly";
 
 # check if device have vendor_boot
-if [ -e /dev/block/bootdevice/by-name/vendor_boot ]; then
+if [ -e /dev/block/by-name/vendor_boot ]; then
   VENDOR_BOOT_EXIST=1;
 else
   VENDOR_BOOT_EXIST=0;
@@ -33,7 +33,7 @@ fi
 KERNEL_VERSION=$(cat /proc/version | cut -d' ' -f3 | cut -d'.' -f1)
 
 # boot variables
-BLOCK=/dev/block/bootdevice/by-name/boot;
+BLOCK=/dev/block/by-name/boot;
 RAMDISK_COMPRESSION=auto;
 PATCH_VBMETA_FLAG=auto;
 
