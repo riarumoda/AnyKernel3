@@ -34,6 +34,7 @@ KERNEL_VERSION=$(cat /proc/version | cut -d' ' -f3 | cut -d'.' -f1)
 
 # boot variables
 BLOCK=/dev/block/by-name/boot;
+IS_SLOT_DEVICE=auto;
 RAMDISK_COMPRESSION=auto;
 PATCH_VBMETA_FLAG=auto;
 
